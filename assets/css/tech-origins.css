@@ -1,0 +1,127 @@
+/* /tech-origins: palette and type come from the podcast's cover art. */
+.tech-origins {
+  --to-bg: #170A06;
+  --to-glow: #3A160E;
+  --to-cream: #FFE8C4;
+  --to-gold: #FFC871;
+  --to-amber: #E8963A;
+  --to-neon: #FF2D7E;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px;
+  border-radius: 20px;
+  background: radial-gradient(ellipse at 20% 0%, var(--to-glow) 0%, var(--to-bg) 65%);
+  color: var(--to-cream);
+  font-family: 'Figtree', var(--body-font);
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.tech-origins *,
+.tech-origins *::before { box-sizing: border-box; }
+
+/* The page's own section shrink-wraps by default; let the panel fill it. */
+section#main:has(.tech-origins) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.tech-origins h1,
+.tech-origins h2 {
+  margin: 0 0 16px;
+  color: var(--to-cream);
+  font-family: 'Young Serif', Georgia, serif;
+  font-weight: 400;
+  line-height: 1.1;
+}
+.tech-origins h1 { font-size: 60px; }
+.tech-origins h2 { font-size: 32px; }
+.tech-origins p { margin: 0 0 16px; }
+
+.tech-origins__hero {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.tech-origins img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+.tech-origins .tech-origins__cover { box-shadow: 0 0 60px rgba(232, 150, 58, 0.25); }
+
+.tech-origins__lede { font-size: 22px; line-height: 1.4; }
+
+.tech-origins__listen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.tech-origins__listen a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1.5px solid var(--to-amber);
+  border-radius: 999px;
+  color: var(--to-cream);
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.tech-origins__listen a:hover,
+.tech-origins__listen a:focus-visible {
+  background: var(--to-cream);
+  color: var(--to-bg);
+}
+
+.tech-origins__episode {
+  margin-top: 48px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(232, 150, 58, 0.35);
+}
+.tech-origins .tech-origins__label { margin-bottom: 8px; color: var(--to-gold); font-size: 16px; }
+
+.tech-origins__columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  margin: 24px 0 32px;
+}
+.tech-origins__thumb {
+  display: block;
+  border-radius: 14px;
+  transition: box-shadow 0.4s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.tech-origins__thumb:hover,
+.tech-origins__thumb:focus-visible { box-shadow: 0 0 0 2px var(--to-neon), 0 0 36px rgba(255, 45, 126, 0.45); }
+
+.tech-origins__player {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  section#main:has(.tech-origins) { padding: 12px; }
+  .tech-origins { padding: 24px 20px; font-size: 17px; }
+  .tech-origins__hero,
+  .tech-origins__columns { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .tech-origins .tech-origins__cover { width: 220px; }
+  .tech-origins h1 { font-size: 44px; }
+  .tech-origins h2 { font-size: 28px; }
+  .tech-origins__lede { font-size: 20px; }
+}

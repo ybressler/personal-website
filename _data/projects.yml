@@ -1,3 +1,8 @@
+- name: Tech Origins Podcast
+  about: "The founding moments of the companies that shaped the modern world.
+    Every season is one year. Every episode is one company."
+  url: /tech-origins
+  logo: images/tech-origins-podcast.jpeg
 - name: Open Broadway Data
   about: "Open Broadway Data is an open data platform which
     aims to collect, display, and analyze data from all

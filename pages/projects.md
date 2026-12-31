@@ -19,7 +19,7 @@ menus:
       <div class="content">
         <h2>{{ item.name }}</h2>
         <p>{{ item.about }}</p>
-        <a href="{{ item.url }}" target="_blank">
+        <a href="{{ item.url }}"{% if item.url contains '://' %} target="_blank"{% endif %}>
           Learn More <i class="fas fa-arrow-right"></i>
         </a>
       </div>
