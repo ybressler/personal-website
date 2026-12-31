@@ -430,6 +430,10 @@ section#sparkly-header {
     .header-links {
       bottom: 72px;
     }
+    /* Seven icons have to fit side by side on a 360px phone. */
+    .header-icons .icon {
+      margin: 5px 2px;
+    }
     .hero-cta {
       font-size: 13px;
       padding: 8px 16px;
