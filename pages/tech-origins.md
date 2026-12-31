@@ -5,8 +5,7 @@ description: "We examine the tech companies that came out of each year. Every se
 permalink: /tech-origins
 image: /images/tech-origins-podcast.jpeg
 youtube_url: https://www.youtube.com/watch?v=b1lNJY8PCuI
-# Paste the Apple Podcasts show link here and its button appears.
-apple_url:
+apple_url: https://podcasts.apple.com/us/podcast/tech-origins-podcast/id6854439159
 ---
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700&family=Young+Serif&display=swap">
