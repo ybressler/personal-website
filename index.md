@@ -21,6 +21,7 @@ in a unique way. This makes me fun to work with!
 
 ## Interesting Stuff: <i class="fas fa-star"></i>
 * [Read my tech articles on Medium](https://medium.com/@yaakovbressler)
+* [Listen to my podcast, Tech Origins](/tech-origins)
 
 ## Contributions
 Check out some of the interesting projects I've worked on:
